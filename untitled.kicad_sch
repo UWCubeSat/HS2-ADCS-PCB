@@ -764,7 +764,7 @@
 			(uuid "6a6bab52-27a2-4b3d-9615-b452bd67af12")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/56bff2c6-d436-4181-a16a-73d37f831ac1"
 					(reference "#PWR052")
 					(unit 1)
@@ -859,7 +859,7 @@
 			(uuid "7473ca7d-786a-4393-b9ba-82b111983b89")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/56bff2c6-d436-4181-a16a-73d37f831ac1"
 					(reference "J11")
 					(unit 1)
@@ -946,7 +946,7 @@
 			(uuid "a898b9ad-08ed-466f-a8ea-18752b7f7f56")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/56bff2c6-d436-4181-a16a-73d37f831ac1"
 					(reference "#PWR053")
 					(unit 1)
@@ -1033,7 +1033,7 @@
 			(uuid "d1f52caf-607a-446b-b461-f7360caeb663")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/56bff2c6-d436-4181-a16a-73d37f831ac1"
 					(reference "TP8")
 					(unit 1)
@@ -1119,7 +1119,7 @@
 			(uuid "3dd46149-8533-4f22-9181-04313c472942")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/56bff2c6-d436-4181-a16a-73d37f831ac1"
 					(reference "TP9")
 					(unit 1)

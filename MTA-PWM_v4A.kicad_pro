@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.3,
+          "height": 0.6,
+          "width": 0.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -195,7 +195,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -207,7 +206,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -219,7 +217,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -527,7 +524,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "MTA-PWM_v4.kicad_pro",
+    "filename": "MTA-PWM_v4A.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -562,8 +559,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -686,6 +683,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -693,18 +698,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "MTA-PWM_v4.kicad_sch",
-        "name": "MTA-PWM_v4",
+        "filename": "MTA-PWM_v4A.kicad_sch",
+        "name": "MTA-PWM_v4A",
         "uuid": "8114d6b5-c058-4094-9533-bb1ec7de29de"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-61,C1,C3-8,D1,H1-16,J3-14,R1-12,TP1-13,U1-6",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "8114d6b5-c058-4094-9533-bb1ec7de29de",
-      "MTA-PWM_v4"
+      "MTA-PWM_v4A"
     ],
     [
       "1443e1f4-8306-461e-b002-5d6db02e6cf9",

@@ -1824,7 +1824,7 @@
 			(uuid "2aa82bbd-e8c2-42e3-9667-4b3a005725c5")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR028")
 					(unit 1)
@@ -1906,7 +1906,7 @@
 			(uuid "80c9a8e9-3690-4700-ae3e-bf95cbcdfa69")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "J3")
 					(unit 1)
@@ -1948,7 +1948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 173.482 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -1988,7 +1988,7 @@
 			(uuid "82c03810-dd15-4597-80f5-12d3eb717b18")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "R2")
 					(unit 1)
@@ -2067,7 +2067,7 @@
 			(uuid "c6b2539c-14e7-48ee-a369-c4b3d4f09cfb")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "TP2")
 					(unit 1)
@@ -2145,7 +2145,7 @@
 			(uuid "e3797682-8709-4628-9c9d-61a0eedd95d2")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR027")
 					(unit 1)
@@ -2227,7 +2227,7 @@
 			(uuid "89301a3b-7654-429e-b5fc-a84ee7c19a6b")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "J5")
 					(unit 1)
@@ -2305,7 +2305,7 @@
 			(uuid "50f58d6c-5931-40bc-a472-ec4fe5d7c459")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR017")
 					(unit 1)
@@ -2383,7 +2383,7 @@
 			(uuid "27811c66-41d9-457d-a06a-a7af5bf0deae")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR019")
 					(unit 1)
@@ -2425,7 +2425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+		(property "Footprint" "HS2_parts:SOIC-8-DDA-DRV8231_TEX"
 			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2486,7 +2486,7 @@
 			(uuid "4ebe4516-fa1c-432a-914d-8afb8d1cca37")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "U2")
 					(unit 1)
@@ -2564,7 +2564,7 @@
 			(uuid "79cfc779-9fdb-4e90-ac6c-82ace2716855")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR016")
 					(unit 1)
@@ -2606,7 +2606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+		(property "Footprint" "HS2_parts:SOIC-8-DDA-DRV8231_TEX"
 			(at 87.63 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2667,7 +2667,7 @@
 			(uuid "b0311faa-9126-40d5-8eb5-4074e8da7651")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "U3")
 					(unit 1)
@@ -2744,7 +2744,7 @@
 			(uuid "d960a6be-af9a-4fe0-88ad-c97dd67f7842")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR035")
 					(unit 1)
@@ -2822,7 +2822,7 @@
 			(uuid "5c3314a1-8290-4e2f-85ad-4400b7a7a396")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR018")
 					(unit 1)
@@ -2900,7 +2900,7 @@
 			(uuid "932552c9-b116-43df-82d8-9a79d34f39d2")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR026")
 					(unit 1)
@@ -2977,7 +2977,7 @@
 			(uuid "02087ff0-73de-4b65-9eef-a33bcf336590")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR010")
 					(unit 1)
@@ -3054,7 +3054,7 @@
 			(uuid "f78dd717-12e8-4199-bcea-0e878bd0921b")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR015")
 					(unit 1)
@@ -3132,7 +3132,7 @@
 			(uuid "359bb383-63a9-4ce3-8fc3-5bf49ebdf458")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR014")
 					(unit 1)
@@ -3209,7 +3209,7 @@
 			(uuid "4247fc3d-dad0-4308-841d-43321349f856")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "#PWR011")
 					(unit 1)
@@ -3251,7 +3251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 97.282 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -3291,7 +3291,7 @@
 			(uuid "60527181-a188-4bee-a73f-7d1f3139be5d")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "R1")
 					(unit 1)
@@ -3370,7 +3370,7 @@
 			(uuid "f407834b-c643-458e-a75f-ad96b07cc3f1")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "TP3")
 					(unit 1)
@@ -3413,7 +3413,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+		(property "Footprint" "HS2_parts:SOIC-8-DDA-DRV8231_TEX"
 			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3474,7 @@
 			(uuid "767bfb85-2b46-4eaa-bf04-9da03402fc01")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "U1")
 					(unit 1)
@@ -3556,7 +3556,7 @@
 			(uuid "6bcda457-e5c2-4ba7-bed4-22c7cc25e5e3")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "J4")
 					(unit 1)
@@ -3635,7 +3635,7 @@
 			(uuid "61832114-9d8e-4f5c-ba6f-cbd672b2d413")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "TP1")
 					(unit 1)
@@ -3677,7 +3677,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 97.282 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -3717,7 +3717,7 @@
 			(uuid "6b2450b3-1074-4263-bd0c-e95db9729ba8")
 		)
 		(instances
-			(project "MTA-PWM_v4"
+			(project "MTA-PWM_v4A"
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/1443e1f4-8306-461e-b002-5d6db02e6cf9"
 					(reference "R3")
 					(unit 1)
