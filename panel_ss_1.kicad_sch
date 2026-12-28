@@ -992,16 +992,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 92.71) (xy 121.92 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25edf646-8a0e-41b9-978f-7268054dc8c0")
-	)
-	(wire
-		(pts
 			(xy 138.43 82.55) (xy 121.92 82.55)
 		)
 		(stroke
@@ -1012,16 +1002,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 109.22) (xy 123.19 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44ae21d8-48d8-4d64-92af-d11d50c70bb8")
-	)
-	(wire
-		(pts
 			(xy 152.4 82.55) (xy 152.4 92.71)
 		)
 		(stroke
@@ -1029,16 +1009,6 @@
 			(type default)
 		)
 		(uuid "44c3e8fc-d657-4421-8c03-318a84da1791")
-	)
-	(wire
-		(pts
-			(xy 121.92 104.14) (xy 123.19 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b15a0a8-ecb8-47b2-b8a0-d67578d57141")
 	)
 	(wire
 		(pts
@@ -1129,6 +1099,56 @@
 			(type default)
 		)
 		(uuid "d6d36503-c627-4519-9472-44c162c7545c")
+	)
+	(wire
+		(pts
+			(xy 121.92 92.71) (xy 121.92 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61ba7986-dee3-4bd4-9193-1ba529809b3f")
+	)
+	(wire
+		(pts
+			(xy 121.92 109.22) (xy 123.19 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32403b61-bbda-4564-a045-35d97eef79af")
+	)
+	(wire
+		(pts
+			(xy 115.57 109.22) (xy 119.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a010170-853f-4fc8-b240-900fe7ba009b")
+	)
+	(wire
+		(pts
+			(xy 119.38 109.22) (xy 119.38 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e33054c-e356-4f93-904d-cd39ced11b49")
+	)
+	(wire
+		(pts
+			(xy 119.38 104.14) (xy 123.19 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65c47fbe-61cb-44be-89bd-713af61ff9c4")
 	)
 	(hierarchical_label "ss_sig"
 		(shape input)
@@ -2198,6 +2218,267 @@
 				)
 				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/c6df210f-c7e2-45da-9506-0366f9d15638"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 161.29 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6806efaf-90b5-401f-bb0c-3b9b66bec620")
+		(property "Reference" "C9"
+			(at 165.1 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 165.1 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 162.2552 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 161.29 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab5da52e-c485-4c85-8344-cc8043b25d6d")
+		)
+		(pin "2"
+			(uuid "4f402933-00a8-4b2c-b065-5d00a26949fe")
+		)
+		(instances
+			(project "MTA-PWM_v4A"
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/43e4173e-9536-45fa-936b-6be9dad84220"
+					(reference "C11")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/7e30e3ef-f33e-4d03-bdf6-b931b1d24a59"
+					(reference "C10")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/c6df210f-c7e2-45da-9506-0366f9d15638"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 161.29 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f52d58a-9c76-4fc4-b7b7-ebbcd5fc7909")
+		(property "Reference" "#PWR0103"
+			(at 161.29 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 164.338 114.046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 161.29 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b373fcf-9791-47d7-99fa-a42f19202d44")
+		)
+		(instances
+			(project "MTA-PWM_v4A"
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/43e4173e-9536-45fa-936b-6be9dad84220"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/7e30e3ef-f33e-4d03-bdf6-b931b1d24a59"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/c6df210f-c7e2-45da-9506-0366f9d15638"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 161.29 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9f586bf-0f63-4ef1-8185-7b5a2a3751e1")
+		(property "Reference" "#PWR0106"
+			(at 161.29 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.29 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a3f485b-dd96-48a1-a120-c40d57dce445")
+		)
+		(instances
+			(project "MTA-PWM_v4A"
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/43e4173e-9536-45fa-936b-6be9dad84220"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/7e30e3ef-f33e-4d03-bdf6-b931b1d24a59"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+				(path "/8114d6b5-c058-4094-9533-bb1ec7de29de/c6df210f-c7e2-45da-9506-0366f9d15638"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
