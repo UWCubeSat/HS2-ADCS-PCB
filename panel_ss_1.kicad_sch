@@ -1147,7 +1147,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -1197,6 +1197,17 @@
 			)
 		)
 		(property "Description" "Single 1.8V, microPower, CMOS Operational Amplifiers, Zero-Drift Series, SOT-23-5"
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1392,6 +1403,17 @@
 				)
 			)
 		)
+		(property "MPN" "C25104"
+			(at 115.57 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db25067b-08e7-41b4-bab9-6f10c2b4965a")
 		)
@@ -1557,6 +1579,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 115.57 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C25850"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1828,6 +1861,17 @@
 				)
 			)
 		)
+		(property "MPN" "C15849"
+			(at 106.68 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "59467d20-c46a-466c-a28a-5c418b89c6e4")
 		)
@@ -1916,6 +1960,17 @@
 				)
 			)
 		)
+		(property "MPN" "C25850"
+			(at 142.24 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3058330-a543-4261-9001-c3e219bbcc1a")
 		)
@@ -1946,7 +2001,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -1996,6 +2051,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 85.09 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 85.09 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2085,6 +2151,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 142.24 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1523"
+			(at 142.24 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

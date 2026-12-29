@@ -78,14 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|110796509|120135000|43a599a1-9957-4d2a-96d8-56c53b1a4840|867d395e-9d12-40b5-af16-f5a4c5051725",
-          ""
-        ],
-        [
-          "courtyards_overlap|114353034|53104999|43a599a1-9957-4d2a-96d8-56c53b1a4840|83943066-0add-4a5c-93d2-16d9842f1245",
-          ""
-        ],
-        [
           "lib_footprint_mismatch|111035225|49759000|792915dc-a8d1-45ac-a1fc-a29aa4d172c6|00000000-0000-0000-0000-000000000000",
           ""
         ],
@@ -179,7 +171,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -623,6 +615,12 @@
           "show": true
         },
         {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
+        },
+        {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
@@ -645,12 +643,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -703,7 +713,7 @@
         "uuid": "8114d6b5-c058-4094-9533-bb1ec7de29de"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U3,U7",
     "variants": []
   },
   "sheets": [
